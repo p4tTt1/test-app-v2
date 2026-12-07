@@ -23,6 +23,18 @@
    }
   }
  },
+ "190": {
+  "name": "Ameisgasse 44,Märzstraße 182+184",
+  "addr": "Ameisgasse 44,Märzstraße 182+184, 1140 Wien",
+  "url": "https://www.nhg.at/Projekte/Details/?city=Wien&id=190",
+  "tops": {
+   "35603": {
+    "info": "85,37m² | monatliche Kosten: € 930,77",
+    "where": "1140 Wien Ameisgasse 44 , Top 4, Stiege 3",
+    "signup": "gone"
+   }
+  }
+ },
  "73": {
   "name": "Anton Schall-Gasse 5",
   "addr": "Anton Schall-Gasse 5, 1210 Wien",
