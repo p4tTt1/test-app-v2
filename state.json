@@ -11,6 +11,18 @@
    }
   }
  },
+ "533": {
+  "name": "Drechslergasse 10",
+  "addr": "Drechslergasse 10, 1140 Wien",
+  "url": "https://www.nhg.at/Projekte/Details/?city=Wien&id=533",
+  "tops": {
+   "17983": {
+    "info": "85,21m² | monatliche Kosten: € 825,59",
+    "where": "1140 Wien Drechslergasse 10 , Top 13",
+    "signup": "gone"
+   }
+  }
+ },
  "73": {
   "name": "Anton Schall-Gasse 5",
   "addr": "Anton Schall-Gasse 5, 1210 Wien",
@@ -20,6 +32,18 @@
     "info": "2 Zimmer  | 46,73m² | monatliche Kosten: € 472,97 | Finanzierung: € 2.387,77",
     "where": "1210 Wien Anton Schall-Gasse 5 , Top 18, Stiege 6",
     "signup": "gone"
+   }
+  }
+ },
+ "102": {
+  "name": "Ottilie-Bondy-Promenade 3",
+  "addr": "Ottilie-Bondy-Promenade 3, 1210 Wien",
+  "url": "https://www.nhg.at/Projekte/Details/?city=Wien&id=102",
+  "tops": {
+   "11078": {
+    "info": "97,61m² | monatliche Kosten: € 1.313,08",
+    "where": "1210 Wien Ottilie-Bondy-Promenade 3 , Top 100",
+    "signup": "open"
    }
   }
  },
