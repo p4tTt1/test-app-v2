@@ -64,5 +64,17 @@
   "addr": "Antonie-Lehr-Straße 8, 1210 Wien",
   "url": "https://www.nhg.at/Projekte/Details/?city=Wien&id=404",
   "tops": {}
+ },
+ "505": {
+  "name": "Hochmuthgasse 5",
+  "addr": "Hochmuthgasse 5, 1220 Wien",
+  "url": "https://www.nhg.at/Projekte/Details/?city=Wien&id=505",
+  "tops": {
+   "37868": {
+    "info": "79,27m² | monatliche Kosten: € 701,73",
+    "where": "1220 Wien Rennbahnweg 60 , Top 33, Stiege 2",
+    "signup": "gone"
+   }
+  }
  }
 }
