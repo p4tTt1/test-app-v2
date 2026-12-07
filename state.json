@@ -11,18 +11,6 @@
    }
   }
  },
- "533": {
-  "name": "Drechslergasse 10",
-  "addr": "Drechslergasse 10, 1140 Wien",
-  "url": "https://www.nhg.at/Projekte/Details/?city=Wien&id=533",
-  "tops": {
-   "17983": {
-    "info": "3 Zimmer  | 85,21m² | monatliche Kosten: € 825,59 | Finanzierung: € 36.266,87",
-    "where": "1140 Wien Drechslergasse 10 , Top 13",
-    "signup": "gone"
-   }
-  }
- },
  "190": {
   "name": "Ameisgasse 44,Märzstraße 182+184",
   "addr": "Ameisgasse 44,Märzstraße 182+184, 1140 Wien",
@@ -31,6 +19,18 @@
    "35603": {
     "info": "3 Zimmer  | 85,37m² | monatliche Kosten: € 930,77 | Finanzierung: € 3.890,99",
     "where": "1140 Wien Ameisgasse 44 , Top 4, Stiege 3",
+    "signup": "gone"
+   }
+  }
+ },
+ "533": {
+  "name": "Drechslergasse 10",
+  "addr": "Drechslergasse 10, 1140 Wien",
+  "url": "https://www.nhg.at/Projekte/Details/?city=Wien&id=533",
+  "tops": {
+   "17983": {
+    "info": "3 Zimmer  | 85,21m² | monatliche Kosten: € 825,59 | Finanzierung: € 36.266,87",
+    "where": "1140 Wien Drechslergasse 10 , Top 13",
     "signup": "gone"
    }
   }
