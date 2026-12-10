@@ -88,5 +88,29 @@
     "signup": "gone"
    }
   }
+ },
+ "400": {
+  "name": "Grete-Zimmer-Gasse 10-12",
+  "addr": "Grete-Zimmer-Gasse 10-12, 1220 Wien",
+  "url": "https://www.nhg.at/Projekte/Details/?city=Wien&id=400",
+  "tops": {
+   "19539": {
+    "info": "57,53m² | monatliche Kosten: € 554,95",
+    "where": "1220 Wien Grete-Zimmer-Gasse 12 , Top 27, Stiege 2",
+    "signup": "gone"
+   }
+  }
+ },
+ "652": {
+  "name": "Marlen-Haushofer-Weg 1",
+  "addr": "Marlen-Haushofer-Weg 1, 1220 Wien",
+  "url": "https://www.nhg.at/Projekte/Details/?city=Wien&id=652",
+  "tops": {
+   "18611": {
+    "info": "2 Zimmer  | 52,46m² | monatliche Kosten: € 488,32 | Finanzierung: € 3.141,95",
+    "where": "1220 Wien Marlen-Haushofer-Weg 1 , Top 29, Stiege 1",
+    "signup": "gone"
+   }
+  }
  }
 }
