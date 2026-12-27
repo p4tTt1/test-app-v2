@@ -11,18 +11,6 @@
    }
   }
  },
- "302": {
-  "name": "Flurschützstraße 5",
-  "addr": "Flurschützstraße 5, 1120 Wien",
-  "url": "https://www.nhg.at/Projekte/Details/?city=Wien&id=302",
-  "tops": {
-   "42613": {
-    "info": "60,13m² | monatliche Kosten: € 523,25",
-    "where": "1120 Wien Flurschützstraße 5 , Top 19, Stiege 1",
-    "signup": "gone"
-   }
-  }
- },
  "190": {
   "name": "Ameisgasse 44,Märzstraße 182+184",
   "addr": "Ameisgasse 44,Märzstraße 182+184, 1140 Wien",
@@ -43,6 +31,18 @@
    "17983": {
     "info": "3 Zimmer  | 85,21m² | monatliche Kosten: € 825,59 | Finanzierung: € 36.266,87",
     "where": "1140 Wien Drechslergasse 10 , Top 13",
+    "signup": "gone"
+   }
+  }
+ },
+ "745": {
+  "name": "Friedmanngasse 1D",
+  "addr": "Friedmanngasse 1D, 1160 Wien",
+  "url": "https://www.nhg.at/Projekte/Details/?city=Wien&id=745",
+  "tops": {
+   "15216": {
+    "info": "98,73m² | monatliche Kosten: € 1.407,55 | Finanzierung: € 11.879,63",
+    "where": "1160 Wien Friedmanngasse 1D , Top 36",
     "signup": "gone"
    }
   }
